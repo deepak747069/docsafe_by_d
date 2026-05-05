@@ -1,0 +1,29 @@
+Privacy Policy for DocSafe by D
+
+DocSafe by D is a free private document saver app.
+
+1. Local storage
+DocSafe by D stores user documents locally on the user's device by default. The app does not upload documents to our server by default.
+
+2. No ads
+DocSafe by D does not show third-party ads.
+
+3. No selling data
+DocSafe by D does not sell user data.
+
+4. No document tracking
+DocSafe by D does not track or read the content of user documents.
+
+5. Permissions
+The app may request camera, file, gallery and biometric permissions only for adding documents, viewing documents, sharing documents and unlocking the app.
+
+6. User control
+Users can add, view, share and delete their own documents. Sharing is controlled by the user.
+
+7. Security responsibility
+The app uses local-first storage and encryption, but no app can guarantee zero risk. Users are responsible for keeping their phone, PIN and backups safe.
+
+8. Recovery limitation
+The developer cannot recover user PIN or user documents if the user loses access to their device or deletes app data.
+
+Contact: add your support email here.

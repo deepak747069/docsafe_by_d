@@ -1,0 +1,27 @@
+App Name:
+DocSafe by D: Document Saver
+
+Short Description:
+Save, organize, view and share your documents privately on your phone.
+
+Full Description:
+DocSafe by D is a free private document saver app that helps you save, organize, view and share your important documents directly on your phone.
+
+You can store identity documents, vehicle papers, education certificates, medical reports, finance papers, property documents, warranty cards and other important files in organized folders.
+
+DocSafe by D is built with a privacy-first approach. Your documents stay on your phone by default. The app does not upload your documents to any server, does not show ads, and does not sell your data.
+
+Key Features:
+• Save documents from camera, gallery or PDF/file upload
+• Organize documents into folders
+• View images and PDFs/files
+• Share documents when needed
+• Search documents by name
+• Protect app with PIN and fingerprint
+• Local-first document storage
+• No ads
+• No tracking
+• Free to use
+
+Important:
+DocSafe by D helps users organize and store their own documents privately on their device. Users are responsible for keeping their phone, PIN and backup safe.
